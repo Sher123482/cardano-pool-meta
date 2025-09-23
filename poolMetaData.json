@@ -1,0 +1,7 @@
+{
+  "name": "My Test Pool",
+  "description": "測試網練習用礦池",
+  "ticker": "TPOOL",
+  "homepage": "https://example.com",
+  "pledge": 1000000000
+}
